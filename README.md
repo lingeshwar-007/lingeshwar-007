@@ -13,6 +13,11 @@
 
 </div>
 
+<div align="center">
+  <img src="./assets/luffy-sky.gif" width="600" alt="Luffy sky animation" />
+</div>
+
+
 ---
 
 # 👤 WHOAMI
