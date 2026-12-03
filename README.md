@@ -192,24 +192,6 @@ drwxr-xr-x  Cyber Security Internship
 
 ---
 
-# 📊 GITHUB SYSTEM MONITOR
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anbazhaganlingesh-byte&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00FF88&text_color=FFFFFF" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anbazhaganlingesh-byte&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anbazhaganlingesh-byte&hide_border=true&background=0D1117&ring=00E5FF&fire=00FF88&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA" />
-
-</div>
-
----
-
 # 🎯 CURRENT MISSION
 
 ~~~bash
