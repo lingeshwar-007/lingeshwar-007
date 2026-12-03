@@ -163,7 +163,7 @@ STATUS: SYSTEM ONLINE
 <img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://github.com/anbazhaganlingesh-byte">
+<a href="https://github.com/lingeshwar-007">
 <img src="https://img.shields.io/badge/GitHub-FOLLOW-FFFFFF?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" />
 </a>
 
