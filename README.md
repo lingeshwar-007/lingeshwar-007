@@ -132,57 +132,6 @@ Linux Security
 
 ---
 
-# 🏆 CTF TERMINAL
-
-~~~bash
-┌──(lingeshwar㉿ctf)-[~/achievements]
-└─$ ./show-achievements.sh
-~~~
-
-~~~text
-╔══════════════════════════════════════════════╗
-║             SECURITY ACHIEVEMENTS            ║
-╚══════════════════════════════════════════════╝
-
-[ SUCCESS ] $N1PH€RS 3.0 International CTF
-
-    🏆 RESULT: 9th PLACE
-
-------------------------------------------------
-
-[ SUCCESS ] z0d1ak CTF Qualifiers
-
-    🎯 RANK: #70
-    👥 TOTAL: 1,253 Participants
-    👾 TEAM: BitBr34kers
-
-------------------------------------------------
-
-STATUS: CONTINUING TO CAPTURE FLAGS...
-~~~
-
----
-
-# 🎯 CURRENT MISSION
-
-~~~bash
-┌──(root㉿lingeshwar)-[~/mission]
-└─# cat goals.txt
-~~~
-
-~~~text
-[ ] Build advanced cybersecurity projects
-[ ] Improve penetration testing skills
-[ ] Participate in more CTF competitions
-[ ] Learn advanced network security
-[ ] Explore web application security
-[ ] Contribute to open-source projects
-[ ] Build a strong cybersecurity portfolio
-[>] Never stop learning...
-~~~
-
----
-
 # ⚡ LIVE STATUS
 
 ~~~bash
