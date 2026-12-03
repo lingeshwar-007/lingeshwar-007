@@ -15,26 +15,6 @@
 
 ---
 
-# 🖥️ SYSTEM BOOT
-
-~~~text
-┌──(root㉿lingeshwar)-[~]
-└─# ./boot.sh
-
-[ OK ] Initializing portfolio environment...
-[ OK ] Loading cybersecurity modules...
-[ OK ] Connecting to Linux subsystem...
-[ OK ] Loading CTF experience...
-[ OK ] Starting network security services...
-[ OK ] GuardSpot security module detected...
-[ OK ] System initialized successfully.
-
-┌──(root㉿lingeshwar)-[~]
-└─# _
-~~~
-
----
-
 # 👤 WHOAMI
 
 ~~~bash
@@ -51,26 +31,6 @@ STATUS      : Active
 ~~~
 
 I am a Computer Science and Engineering student building practical experience in cybersecurity through security projects, Linux administration, networking, security tools, and Capture The Flag competitions. I enjoy understanding how systems, networks, and applications work, identifying security weaknesses, and building practical solutions to improve security.
-
----
-
-# 📂 DIRECTORY STRUCTURE
-
-~~~text
-~/lingeshwar/
-│
-├── 📁 ctf/
-│   ├── cryptography
-│   ├── web-exploitation
-│   ├── forensics
-│   └── reverse-engineering
-│
-└── 📁 skills/
-    ├── python
-    ├── c
-    ├── java
-    └── linux
-~~~
 
 ---
 
@@ -199,37 +159,6 @@ Linux Security
 ------------------------------------------------
 
 STATUS: CONTINUING TO CAPTURE FLAGS...
-~~~
-
----
-
-# 🧠 CTF EXPERIENCE
-
-~~~bash
-┌──(root㉿lingeshwar)-[~/ctf]
-└─# ls -R
-~~~
-
-~~~text
-📁 cryptography/
-   ├── MD5 Collisions
-   ├── Mersenne Twister
-   ├── LCG Reversal
-   └── Custom Crypto Challenges
-
-📁 web-security/
-   ├── CSRF
-   ├── IDOR
-   ├── SSTI
-   └── SQL Injection
-
-📁 forensics/
-   ├── Audio Steganography
-   └── Digital Forensics
-
-📁 reverse-engineering/
-   ├── Binary Analysis
-   └── Reverse Engineering
 ~~~
 
 ---
