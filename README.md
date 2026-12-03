@@ -100,42 +100,6 @@ FRAMEWORKS
 
 ---
 
-# 🐧 LINUX & NETWORKING
-
-~~~bash
-┌──(root㉿lingeshwar)-[~/systems]
-└─# tree --network
-~~~
-
-~~~text
-Linux Administration
-│
-├── iptables
-├── dnsmasq
-├── hostapd
-├── SSH
-├── Paramiko
-├── systemd
-└── Network Monitoring
-~~~
-
-~~~bash
-┌──(root㉿lingeshwar)-[~/systems]
-└─# echo $INTERESTS
-~~~
-
-~~~text
-Network Security
-Penetration Testing
-Web Application Security
-Digital Forensics
-IoT Security
-CTF Challenges
-Linux Security
-~~~
-
----
-
 # ⚡ LIVE STATUS
 
 ~~~bash
