@@ -160,11 +160,20 @@ STATUS: SYSTEM ONLINE
 <div align="center">
 
 <a href="https://www.linkedin.com/in/lingeshwar-a">
-<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://github.com/lingeshwar-007">
-<img src="https://img.shields.io/badge/GitHub-FOLLOW-FFFFFF?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" />
+<a href="https://www.linkedin.com/in/lingeshwar-a">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://tryhackme.com/p/Lingeshanbazhaga">
+<img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/lingesh_07/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 </a>
 
 </div>
