@@ -163,35 +163,6 @@ STATUS: CONTINUING TO CAPTURE FLAGS...
 
 ---
 
-# 📜 CERTIFICATIONS
-
-~~~bash
-┌──(root㉿lingeshwar)-[~/certifications]
-└─# ls -la
-~~~
-
-~~~text
-drwxr-xr-x  Certified Ethical Hacking & Pen-Testing Bootcamp
-            └── Cappriciosec University
-            └── Status: COMPLETED
-            └── Year: 2026
-
-drwxr-xr-x  Cyber Security Internship
-            └── CodeAlpha
-            └── Status: COMPLETED
-            └── Year: 2026
-~~~
-
-<div align="center">
-
-![Ethical Hacking](https://img.shields.io/badge/CERTIFIED-ETHICAL%20HACKING-00E5FF?style=for-the-badge&labelColor=0D1117)
-
-![Cyber Security](https://img.shields.io/badge/CYBER%20SECURITY-INTERNSHIP-00FF88?style=for-the-badge&labelColor=0D1117)
-
-</div>
-
----
-
 # 🎯 CURRENT MISSION
 
 ~~~bash
