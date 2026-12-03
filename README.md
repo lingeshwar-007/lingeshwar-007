@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./assets/luffy-sky.gif" width="600" alt="Luffy Gear 5 animation" />
+</div>
+
+<div align="center">
   🐉 LINGESHWAR A
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=900&lines=root%40lingeshwar%3A~%23+whoami;LINGESHWAR+A;Cybersecurity+Student+%7C+CTF+Player;Network+Security+%7C+Linux+Enthusiast;Keep+Learning.+Keep+Building.+Keep+Securing." />
@@ -12,11 +16,6 @@
 <img src="https://img.shields.io/badge/SECURITY-LEARNING%20ACTIVE-9D4EDD?style=flat-square&labelColor=0D1117" />
 
 </div>
-
-<div align="center">
-  <img src="./assets/luffy-sky.gif" width="600" alt="Luffy sky animation" />
-</div>
-
 
 ---
 
