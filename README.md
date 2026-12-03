@@ -160,7 +160,7 @@ STATUS: SYSTEM ONLINE
 <div align="center">
 
 <a href="https://www.linkedin.com/in/lingeshwar-a">
-<img src="https://www.linkedin.com/in/lingeshwar-a-940412338/&logo=linkedin&logoColor=white&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="https://github.com/anbazhaganlingesh-byte">
